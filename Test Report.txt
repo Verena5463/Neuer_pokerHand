@@ -1,0 +1,219 @@
+Test Report:
+=== RUN   TestHandValue
+=== RUN   TestHandValue/RoyalFlush
+=== RUN   TestHandValue/StraightFlush1
+=== RUN   TestHandValue/StraightFlush2
+=== RUN   TestHandValue/Poker1
+=== RUN   TestHandValue/Poker2
+=== RUN   TestHandValue/Poker3
+=== RUN   TestHandValue/Poker4
+=== RUN   TestHandValue/FullHouse1
+=== RUN   TestHandValue/FullHouse2
+=== RUN   TestHandValue/Flush1
+=== RUN   TestHandValue/Flush2
+=== RUN   TestHandValue/Straight1
+=== RUN   TestHandValue/Straight2
+=== RUN   TestHandValue/Straight3
+=== RUN   TestHandValue/ThreeKind1
+=== RUN   TestHandValue/ThreeKind2
+=== RUN   TestHandValue/ThreeKind3
+=== RUN   TestHandValue/TwoPairs1
+=== RUN   TestHandValue/TwoPairs2
+=== RUN   TestHandValue/OnePair1
+=== RUN   TestHandValue/OnePair2
+=== RUN   TestHandValue/HighCard1
+=== RUN   TestHandValue/HighCard2
+=== RUN   TestHandValue/HighCard3
+--- PASS: TestHandValue (0.00s)
+    --- PASS: TestHandValue/RoyalFlush (0.00s)
+    --- PASS: TestHandValue/StraightFlush1 (0.00s)
+    --- PASS: TestHandValue/StraightFlush2 (0.00s)
+    --- PASS: TestHandValue/Poker1 (0.00s)
+    --- PASS: TestHandValue/Poker2 (0.00s)
+    --- PASS: TestHandValue/Poker3 (0.00s)
+    --- PASS: TestHandValue/Poker4 (0.00s)
+    --- PASS: TestHandValue/FullHouse1 (0.00s)
+    --- PASS: TestHandValue/FullHouse2 (0.00s)
+    --- PASS: TestHandValue/Flush1 (0.00s)
+    --- PASS: TestHandValue/Flush2 (0.00s)
+    --- PASS: TestHandValue/Straight1 (0.00s)
+    --- PASS: TestHandValue/Straight2 (0.00s)
+    --- PASS: TestHandValue/Straight3 (0.00s)
+    --- PASS: TestHandValue/ThreeKind1 (0.00s)
+    --- PASS: TestHandValue/ThreeKind2 (0.00s)
+    --- PASS: TestHandValue/ThreeKind3 (0.00s)
+    --- PASS: TestHandValue/TwoPairs1 (0.00s)
+    --- PASS: TestHandValue/TwoPairs2 (0.00s)
+    --- PASS: TestHandValue/OnePair1 (0.00s)
+    --- PASS: TestHandValue/OnePair2 (0.00s)
+    --- PASS: TestHandValue/HighCard1 (0.00s)
+    --- PASS: TestHandValue/HighCard2 (0.00s)
+    --- PASS: TestHandValue/HighCard3 (0.00s)
+=== RUN   TestBestHandFromSevenCards
+=== RUN   TestBestHandFromSevenCards/HighCard1
+=== RUN   TestBestHandFromSevenCards/HighCard2
+=== RUN   TestBestHandFromSevenCards/HighCard3
+=== RUN   TestBestHandFromSevenCards/HighCard4
+=== RUN   TestBestHandFromSevenCards/HighCard5
+=== RUN   TestBestHandFromSevenCards/OnePair
+=== RUN   TestBestHandFromSevenCards/OnePair2
+=== RUN   TestBestHandFromSevenCards/OnePair3
+=== RUN   TestBestHandFromSevenCards/OnePair4
+=== RUN   TestBestHandFromSevenCards/OnePair5
+=== RUN   TestBestHandFromSevenCards/OnePair6
+=== RUN   TestBestHandFromSevenCards/TwoPairs
+=== RUN   TestBestHandFromSevenCards/TwoPairs2
+=== RUN   TestBestHandFromSevenCards/TwoPairs3
+=== RUN   TestBestHandFromSevenCards/TwoPairs4
+=== RUN   TestBestHandFromSevenCards/TwoPairs5
+=== RUN   TestBestHandFromSevenCards/TwoPairs6
+=== RUN   TestBestHandFromSevenCards/ThreeOfAKind
+=== RUN   TestBestHandFromSevenCards/ThreeOfAKind2
+=== RUN   TestBestHandFromSevenCards/ThreeOfAKind3
+=== RUN   TestBestHandFromSevenCards/ThreeOfAKind4
+=== RUN   TestBestHandFromSevenCards/ThreeOfAKind5
+=== RUN   TestBestHandFromSevenCards/Straight
+=== RUN   TestBestHandFromSevenCards/Straight2
+=== RUN   TestBestHandFromSevenCards/Straight3
+=== RUN   TestBestHandFromSevenCards/Straight4
+=== RUN   TestBestHandFromSevenCards/Straight5
+=== RUN   TestBestHandFromSevenCards/Flush
+=== RUN   TestBestHandFromSevenCards/Flush2
+=== RUN   TestBestHandFromSevenCards/Flush3
+=== RUN   TestBestHandFromSevenCards/Flush4
+=== RUN   TestBestHandFromSevenCards/Flush5
+=== RUN   TestBestHandFromSevenCards/Flush6
+=== RUN   TestBestHandFromSevenCards/FullHouse
+=== RUN   TestBestHandFromSevenCards/FullHouse2
+=== RUN   TestBestHandFromSevenCards/FullHouse3
+=== RUN   TestBestHandFromSevenCards/FullHouse4
+=== RUN   TestBestHandFromSevenCards/FullHouse5
+=== RUN   TestBestHandFromSevenCards/FullHouse6
+=== RUN   TestBestHandFromSevenCards/FourOfAKind
+=== RUN   TestBestHandFromSevenCards/FourOfAKind2
+=== RUN   TestBestHandFromSevenCards/FourOfAKind3
+=== RUN   TestBestHandFromSevenCards/FourOfAKind4
+=== RUN   TestBestHandFromSevenCards/FourOfAKind5
+=== RUN   TestBestHandFromSevenCards/FourOfAKind6
+=== RUN   TestBestHandFromSevenCards/StraightFlush
+=== RUN   TestBestHandFromSevenCards/StraightFlush2
+=== RUN   TestBestHandFromSevenCards/StraightFlush3
+=== RUN   TestBestHandFromSevenCards/StraightFlush4
+=== RUN   TestBestHandFromSevenCards/StraightFlush5
+=== RUN   TestBestHandFromSevenCards/StraightFlush5#01
+=== RUN   TestBestHandFromSevenCards/RoyalFlush1
+=== RUN   TestBestHandFromSevenCards/RoyalFlush1#01
+--- PASS: TestBestHandFromSevenCards (0.00s)
+    --- PASS: TestBestHandFromSevenCards/HighCard1 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/HighCard2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/HighCard3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/HighCard4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/HighCard5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/OnePair6 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/TwoPairs6 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/ThreeOfAKind (0.00s)
+    --- PASS: TestBestHandFromSevenCards/ThreeOfAKind2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/ThreeOfAKind3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/ThreeOfAKind4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/ThreeOfAKind5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Straight (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Straight2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Straight3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Straight4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Straight5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/Flush6 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FullHouse6 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/FourOfAKind6 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush2 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush3 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush4 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush5 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/StraightFlush5#01 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/RoyalFlush1 (0.00s)
+    --- PASS: TestBestHandFromSevenCards/RoyalFlush1#01 (0.00s)
+=== RUN   TestCompareTwoHands
+=== RUN   TestCompareTwoHands/HighCard_Hand1Wins
+=== RUN   TestCompareTwoHands/HighCard_Draw
+=== RUN   TestCompareTwoHands/HighCard_Hand1Wins2
+=== RUN   TestCompareTwoHands/OnePair_Hand1Wins
+=== RUN   TestCompareTwoHands/OnePair_Draw
+=== RUN   TestCompareTwoHands/OnePair_Hand2Wins
+=== RUN   TestCompareTwoHands/TwoPairs_Hand1Wins
+=== RUN   TestCompareTwoHands/TwoPairs_Draw
+=== RUN   TestCompareTwoHands/TwoPairs_Hand2Wins
+=== RUN   TestCompareTwoHands/ThreeKind_Hand1Wins
+=== RUN   TestCompareTwoHands/ThreeKind_Draw
+=== RUN   TestCompareTwoHands/ThreeKind_Hand2Wins
+=== RUN   TestCompareTwoHands/Straight_Hand1Wins
+=== RUN   TestCompareTwoHands/Straight_Draw
+=== RUN   TestCompareTwoHands/Straight_Hand2Wins
+=== RUN   TestCompareTwoHands/Flush_Hand1Wins
+=== RUN   TestCompareTwoHands/Flush_Draw
+=== RUN   TestCompareTwoHands/Flush_Hand2Wins
+=== RUN   TestCompareTwoHands/FullHouse_Hand1Wins
+=== RUN   TestCompareTwoHands/FullHouse_Draw
+=== RUN   TestCompareTwoHands/FullHouse_Hand2Wins
+=== RUN   TestCompareTwoHands/FourKind_Hand1Wins
+=== RUN   TestCompareTwoHands/FourKind_Draw
+=== RUN   TestCompareTwoHands/FourKind_Hand2Wins
+=== RUN   TestCompareTwoHands/StraightFlush_Hand1Wins
+=== RUN   TestCompareTwoHands/StraightFlush_Draw
+=== RUN   TestCompareTwoHands/StraightFlush_Hand2Wins
+=== RUN   TestCompareTwoHands/RoyalFlush_Draw
+--- PASS: TestCompareTwoHands (0.00s)
+    --- PASS: TestCompareTwoHands/HighCard_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/HighCard_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/HighCard_Hand1Wins2 (0.00s)
+    --- PASS: TestCompareTwoHands/OnePair_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/OnePair_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/OnePair_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/TwoPairs_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/TwoPairs_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/TwoPairs_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/ThreeKind_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/ThreeKind_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/ThreeKind_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/Straight_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/Straight_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/Straight_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/Flush_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/Flush_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/Flush_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/FullHouse_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/FullHouse_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/FullHouse_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/FourKind_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/FourKind_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/FourKind_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/StraightFlush_Hand1Wins (0.00s)
+    --- PASS: TestCompareTwoHands/StraightFlush_Draw (0.00s)
+    --- PASS: TestCompareTwoHands/StraightFlush_Hand2Wins (0.00s)
+    --- PASS: TestCompareTwoHands/RoyalFlush_Draw (0.00s)
+PASS
+ok      poker-proj/poker        0.469s
