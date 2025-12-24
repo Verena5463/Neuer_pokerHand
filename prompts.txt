@@ -1,0 +1,9 @@
+Prompts:
+
+Was sollte ich an meinem Go-Projekt ändern, damit mein Projekt objektorientiert ist?
+
+Ändere die Funktionen der Klasse Hand so um, dass sie Pointer Receivers verwenden.
+
+Bei meinen Tests zum Vergleich zweier Pokerhände gibt es einen Fehler mit den Tiebreaks. Hilf mir diesen zu finden/verbessere den Code.
+
+Teile die folgende Test-Funktion, die zuerst zweimal aus 7 Karten die besten 5 Karten auswählt und diese beiden Hände dann vergleicht, in zwei Testfunktionen auf, damit man die Tests besser unterscheiden kann. Das heißt eine Test-Funktion, die die aus den bereits angegebenen 7 Karten die besten 5 auswählt und eine andere Funktion die zwei Hände vergleicht.
